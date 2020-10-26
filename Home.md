@@ -1,7 +1,5 @@
 Welcome to the XXX wiki!
 
-# XXX Design Documents
-
 [XXX Live]()
  
 + [Background and Overview](background-and-overview)
