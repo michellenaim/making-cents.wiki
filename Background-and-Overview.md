@@ -1,0 +1,1 @@
+-NAME- is a budgeting app that allows users to break down their income into categories based on percentage. Users can set aside a percentage of their savings which is encouraged through a visual component that helps them track how they’re doing with their goals. A community component allows users to encourage each other.
