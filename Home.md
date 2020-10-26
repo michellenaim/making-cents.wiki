@@ -1,6 +1,6 @@
-Welcome to the BudgetingMERN wiki!
+Welcome to the MERNBudgeting wiki!
 
-[BudgetingMERN Live]()
+[MERNBudgeting Live]()
  
 + [Background and Overview](background-and-overview)
 + [Functionality and MVP](functionality-and-mvp)
