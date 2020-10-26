@@ -1,5 +1,3 @@
-# Functionality and MVP
-
 ### 1) User Authorization
   + Users can log in and create an account
   + Users can log in using a demo user
