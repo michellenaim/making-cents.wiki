@@ -1,6 +1,6 @@
-Welcome to the XXX wiki!
+Welcome to the BudgetingMERN wiki!
 
-[XXX Live]()
+[BudgetingMERN Live]()
  
 + [Background and Overview](background-and-overview)
 + [Functionality and MVP](functionality-and-mvp)
