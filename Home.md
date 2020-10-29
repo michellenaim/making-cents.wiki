@@ -1,6 +1,6 @@
-Welcome to the MERNBudgeting wiki!
+Welcome to the MakingCent$ wiki!
 
-[MERNBudgeting Live]()
+[MakingCent$ Live](https://making--cents.herokuapp.com/#/)
  
 + [Background and Overview](background-and-overview)
 + [Functionality and MVP](functionality-and-mvp)
