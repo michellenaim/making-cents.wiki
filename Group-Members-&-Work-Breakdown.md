@@ -14,12 +14,12 @@
 ## October 28
 * Finish Budget Categories frontend - **Michael**
 * Transactions for frontend - **Aishwarya**
-* Start visual component for animating savings - **Lili**
-* Users feed for backend - **Michelle**
+* Start visual component for animating budget split and amount spent - **Lili**
+* Notifications for frontend - **Michelle**
 
 ## October 29
-* Finish visual component (coin jars) - **Lili & Aishwarya**
-* Users feed frontend - **Michelle & Michael**
+* Finish visual component - **Lili & Aishwarya**
+* Link visual component to backend - **Michael & Michelle**
 
 ## October 30
 * Finishing Touches - **All**
