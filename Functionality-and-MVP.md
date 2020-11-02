@@ -14,11 +14,11 @@
   + Users can view their transactions from most recent to least recent
 
 ### 4) Notifications
-  + When users add transactions or edit a transaction amount, they will receive a pop-up notification if the category's total transactions exceeded their allocated budget.
+  + When users add transactions or edit a transaction amount, they will receive a pop-up notification if the category's total transactions exceeded their allocated budget
 
 ### 5) Animating budget split and amount spent (transactions) 
-  + Users will view their budget split and amount spent per category using two different graphs
-  + The graphs will move in real-time when the user increases or decreases a budget split or adds a new transaction.
+  + Users will view their budget split and amount spent per category using two different charts
+  + The charts will move in real-time when the user increases or decreases a budget split or adds a new transaction
 
 ***
 
