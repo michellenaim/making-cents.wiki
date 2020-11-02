@@ -16,5 +16,4 @@ The frontend is rendered through React, and state management is handled by Redux
 
 #### Technical Challenges
 
-Constructing visualization using D3, canvas, or other appropriate library
-
+Constructing visualization using D3, chart.js, or other appropriate library
