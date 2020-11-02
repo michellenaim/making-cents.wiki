@@ -10,13 +10,15 @@
 
 ### 3) Transactions (CRUD) 
   + Users can add/update/delete transactions manually (date, description, amount, budget category)
-  + Users can view all their transactions filtered by date
+  + Users can view all their transactions filtered by category
+  + Users can view their transactions from most recent to least recent
 
 ### 4) Notifications
-  + When users add transactions or edit a transaction amount, they will receive a pop-up notification if they exceeded their allocated budget.
+  + When users add transactions or edit a transaction amount, they will receive a pop-up notification if the category's total transactions exceeded their allocated budget.
 
-### 5) Animating budget split and savings 
-  + Users will view their budget split and savings (coin jars) 
+### 5) Animating budget split and amount spent (transactions) 
+  + Users will view their budget split and amount spent per category using two different graphs
+  + The graphs will move in real-time when the user increases or decreases a budget split or adds a new transaction.
 
 ***
 
