@@ -4,7 +4,7 @@
   + Users can't use certain features without logging in (see their budget, add/update/view/delete transactions)
 
 ### 2) Budget Categories
-  + User adds monthly(?) income to be sectioned into categories
+  + User adds income to be sectioned into categories
   + User’s budget will be split into budget categories where each category will represent a percentage of their total budget
   + Users will be able to add a percentage allocation to selected predefined categories
 
