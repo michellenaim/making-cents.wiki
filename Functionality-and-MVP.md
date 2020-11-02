@@ -1,4 +1,4 @@
-### 1) User Authorization
+### 1) User Authentication
   + Users can log in and create an account
   + Users can log in using a demo user
   + Users can't use certain features without logging in (see their budget, add/update/view/delete transactions)
